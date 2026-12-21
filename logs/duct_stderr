@@ -1,0 +1,47 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:24:24,402 [    INFO] Validating 12 files
+2026-12-21 20:24:34,238 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:34,566 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:34,875 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:34,994 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:35,484 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:35,565 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:35,655 [    INFO] [1/12] sub-20161022-1/sub-20161022-1_ses-20161022T151003_ophys.nwb: OK
+2026-12-21 20:24:35,661 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:36,045 [    INFO] [2/12] sub-20161206-2/sub-20161206-2_ses-20161206T161111_ophys.nwb: OK
+2026-12-21 20:24:36,508 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:24:36,725 [    INFO] [3/12] sub-20170113-4/sub-20170113-4_ses-20170113T171241_ophys.nwb: 3 issues
+2026-12-21 20:24:37,096 [    INFO] [4/12] sub-20170113-2/sub-20170113-2_ses-20170113T124907_ophys.nwb: 3 issues
+2026-12-21 20:24:37,474 [    INFO] [5/12] sub-20170127-1/sub-20170127-1_ses-20170127T111652_ophys.nwb: 3 issues
+2026-12-21 20:24:37,614 [    INFO] [6/12] sub-20170113-3/sub-20170113-3_ses-20170113T150834_ophys.nwb: 3 issues
+2026-12-21 20:24:38,497 [    INFO] [7/12] sub-20161109-2/sub-20161109-2_ses-20161109T211950_ophys.nwb: 4 issues
+2026-12-21 20:24:39,024 [    INFO] [8/12] sub-20170228-3/sub-20170228-3_ses-20170228T165730_ophys.nwb: 5 issues
+2026-12-21 20:24:39,185 [    INFO] [9/12] sub-20161206-1/sub-20161206-1_ses-20161206T123501_ophys.nwb: OK
+2026-12-21 20:24:42,635 [    INFO] [10/12] sub-20170111-1/sub-20170111-1_ses-20170111T123355_ophys.nwb: OK
+2026-12-21 20:24:44,540 [    INFO] [11/12] sub-20170228-4/sub-20170228-4_ses-20170228T185002_ophys.nwb: 4 issues
+2026-12-21 20:24:44,829 [    INFO] [12/12] sub-20170203-1/sub-20170203-1_ses-20170203T122038_ophys.nwb: 4 issues
+2026-12-21 20:24:46,252 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 41
+By severity:
+  ERROR: 4
+  WARNING: 25
+  INFO: 12
+By validator:
+  nwbinspector: 25
+  dandi: 12
+  pynwb: 4
+By standard:
+  N/A: 25
+  DANDI-LAYOUT: 12
+  NWB: 4
+2026-12-21 20:24:46,252 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.24.22Z-3837.log
+2026-12-21 20:24:46,860 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.24.46Z-8313.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

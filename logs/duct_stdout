@@ -1,0 +1,52 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000350 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20161022-1/sub-20161022-1_ses-20161022T151003_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20161206-2/sub-20161206-2_ses-20161206T161111_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20161206-1/sub-20161206-1_ses-20161206T123501_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20170113-4/sub-20170113-4_ses-20170113T171241_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20170113-2/sub-20170113-2_ses-20170113T124907_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20170111-1/sub-20170111-1_ses-20170111T123355_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20170113-3/sub-20170113-3_ses-20170113T150834_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20170127-1/sub-20170127-1_ses-20170127T111652_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20170228-4/sub-20170228-4_ses-20170228T185002_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20170228-3/sub-20170228-3_ses-20170228T165730_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20170203-1/sub-20170203-1_ses-20170203T122038_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/000350/sub-20161109-2/sub-20161109-2_ses-20161109T211950_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 12)
+Registered 12 of 12 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000350 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/000350/000350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000350/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
